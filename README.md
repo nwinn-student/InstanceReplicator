@@ -1,2 +1,5 @@
 # InstanceReplicator
-Micro-batch send a **single** Instance (and descendants) and filtered changes from server to client.
+
+Replica of standard Instance replication, with the ability to filter changes before
+ they cross the server-client boundary.  Filtered changes will not be transmitted,
+ and should a descendant be created and filtered, its changes will not be transmitted.
